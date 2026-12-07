@@ -47,7 +47,7 @@ test = [
 ]
 typing = [
     "mypy>=2.1",
-    "ty>=0.0.108",
+    "ty>=0.0.113",
 ]
 
 [tool.hatch.version]
