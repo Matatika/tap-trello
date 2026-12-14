@@ -42,12 +42,12 @@ dev = [
 ]
 test = [
     "pytest>=9",
-    "pytest-github-actions-annotate-failures>=0.4",
+    "pytest-github-actions-annotate-failures>=0.4.3",
     "singer-sdk[testing]",
 ]
 typing = [
     "mypy>=2.1",
-    "ty>=0.0.113",
+    "ty>=1.2.0",
 ]
 
 [tool.hatch.version]
